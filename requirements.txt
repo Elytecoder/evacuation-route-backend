@@ -1,0 +1,98 @@
+# ========================================
+# EVACUATION ROUTE BACKEND - REQUIREMENTS
+# ========================================
+# Mobile-First AI-Powered Evacuation Route Recommendation System
+# Prototype 1: Backend Foundation
+# Python 3.11+
+# ========================================
+
+# Core Framework
+Django==5.0.1
+djangorestframework==3.14.0
+django-cors-headers==4.3.1  # CORS support for mobile API calls
+django-filter==23.5  # Advanced filtering for API endpoints
+
+# Database
+# Note: psycopg2-binary may have build issues on some systems
+# For development, you can skip PostgreSQL and use SQLite
+# For production, install PostgreSQL and uncomment:
+# psycopg2-binary==2.9.9  # PostgreSQL adapter (with PostGIS support)
+psycopg2-binary>=2.9.0  # PostgreSQL adapter (flexible version)
+
+# Task Queue & Caching
+celery==5.3.6  # Async ML model training and risk prediction
+redis==5.0.1  # Caching for API responses and session storage
+
+# Scientific Computing & Machine Learning
+numpy==1.26.3
+pandas==2.1.4
+scikit-learn==1.4.0  # Random Forest, Naive Bayes models
+scipy==1.11.4  # Statistical functions
+
+# Geospatial
+geopy==2.4.1  # Distance calculations (Haversine)
+
+# Data Validation
+pydantic==2.5.3  # API request/response validation
+
+# API Utilities
+djangorestframework-simplejwt==5.3.1  # JWT authentication (future)
+drf-yasg==1.21.7  # Alternative API documentation
+
+# HTTP & Compression
+requests==2.31.0  # External API calls
+brotli==1.1.0  # Response compression for mobile
+
+# Testing
+pytest==7.4.4
+pytest-django==4.7.0
+pytest-cov==4.1.0  # Code coverage reports
+factory-boy==3.3.0  # Test data factories
+faker==22.0.0  # Fake data generation
+
+# Code Quality
+black==23.12.1  # Code formatting
+flake8==7.0.0  # Linting
+mypy==1.8.0  # Type checking
+pylint==3.0.3  # Additional linting
+isort==5.13.2  # Import sorting
+
+# Documentation
+drf-spectacular==0.27.0  # OpenAPI/Swagger schema generation
+mkdocs==1.5.3  # Documentation site generator
+mkdocs-material==9.5.3  # Material theme for docs
+
+# Utilities
+python-dotenv==1.0.0  # Environment variable management
+python-dateutil==2.8.2  # Date/time utilities
+pytz==2024.1  # Timezone support
+phonenumbers==8.13.28  # Phone number validation (MDRRMO contacts)
+
+# Monitoring & Logging (Optional for Production)
+# sentry-sdk==1.39.2  # Error tracking
+# django-debug-toolbar==4.2.0  # Development debugging
+
+# ========================================
+# INSTALLATION INSTRUCTIONS
+# ========================================
+# 1. Create virtual environment:
+#    python -m venv venv
+#
+# 2. Activate virtual environment:
+#    Windows: venv\Scripts\activate
+#    Linux/Mac: source venv/bin/activate
+#
+# 3. Install dependencies:
+#    pip install -r requirements.txt
+#
+# 4. Verify installation:
+#    pip list
+#
+# ========================================
+# NOTES
+# ========================================
+# - All versions are pinned for reproducibility
+# - Compatible with Python 3.11+
+# - PostgreSQL 15+ recommended for production
+# - SQLite supported for development
+# ========================================

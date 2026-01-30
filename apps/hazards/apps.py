@@ -1,0 +1,10 @@
+"""
+Hazards App Configuration
+"""
+
+from django.apps import AppConfig
+
+
+class HazardsConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.hazards'
